@@ -1,0 +1,8 @@
+numpy>=1.26,<3
+pandas>=2.0,<3
+scikit-learn>=1.4,<2
+lightgbm>=4.3,<5
+xgboost>=2.0,<4
+streamlit>=1.55,<2
+plotly>=5.20,<8
+matplotlib>=3.8,<4
